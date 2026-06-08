@@ -10,11 +10,6 @@ A sleek, modern full-stack weather application featuring a dynamic video backgro
 
 ---
 
-## 📸 Preview
-> 💡 **Tip:** Yahan aap apne project ka ek badhiya sa screenshot ya GIF laga sakte hain taaki log dekhte hi impress ho jayein!
-> 
-> `![Project Demo](path-to-your-image-or-gif.gif)`
-
 ---
 
 ## 🚀 Features
